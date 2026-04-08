@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_action_param_map">
+    <sys_sg_action_param_map action="INSERT_OR_UPDATE">
+        <button display_value="Edit Button (Accessory)">e6eded3e87044b5456cfea8e8bbb35d0</button>
+        <item_parameter display_value="Accessory assigned_to">aaeded3e87044b5456cfea8e8bbb35ad</item_parameter>
+        <sys_class_name>sys_sg_action_param_map</sys_class_name>
+        <sys_created_by>anand_yadav@epam.com</sys_created_by>
+        <sys_created_on>2026-04-08 10:15:48</sys_created_on>
+        <sys_id>a6eded3e87044b5456cfea8e8bbb35f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>aaeded3e87044b5456cfea8e8bbb35ad</sys_name>
+        <sys_package display_value="AccessoriesManagementApplication" source="x_epams_acsmngapp">e58d617a87044b5456cfea8e8bbb35c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AccessoriesManagementApplication">e58d617a87044b5456cfea8e8bbb35c8</sys_scope>
+        <sys_update_name>sys_sg_action_param_map_a6eded3e87044b5456cfea8e8bbb35f7</sys_update_name>
+        <sys_updated_by>anand_yadav@epam.com</sys_updated_by>
+        <sys_updated_on>2026-04-08 10:15:48</sys_updated_on>
+        <ui_parameter display_value="Assigned to">6eeded3e87044b5456cfea8e8bbb35d4</ui_parameter>
+    </sys_sg_action_param_map>
+</record_update>

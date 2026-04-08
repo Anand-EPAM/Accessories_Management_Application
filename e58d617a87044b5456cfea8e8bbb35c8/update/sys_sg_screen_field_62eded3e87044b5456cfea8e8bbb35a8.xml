@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_screen_field">
+    <sys_sg_screen_field action="INSERT_OR_UPDATE">
+        <data_item_field_name>can_print</data_item_field_name>
+        <field_name/>
+        <hidden>false</hidden>
+        <order>130</order>
+        <record_id_field/>
+        <screen display_value="Details">56edad3e87044b5456cfea8e8bbb35fb</screen>
+        <screen_data_item_table>cmdb_ci_acc</screen_data_item_table>
+        <sys_class_name>sys_sg_screen_field</sys_class_name>
+        <sys_created_by>anand_yadav@epam.com</sys_created_by>
+        <sys_created_on>2026-04-08 10:15:48</sys_created_on>
+        <sys_id>62eded3e87044b5456cfea8e8bbb35a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>can_print</sys_name>
+        <sys_package display_value="AccessoriesManagementApplication" source="x_epams_acsmngapp">e58d617a87044b5456cfea8e8bbb35c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AccessoriesManagementApplication">e58d617a87044b5456cfea8e8bbb35c8</sys_scope>
+        <sys_update_name>sys_sg_screen_field_62eded3e87044b5456cfea8e8bbb35a8</sys_update_name>
+        <sys_updated_by>anand_yadav@epam.com</sys_updated_by>
+        <sys_updated_on>2026-04-08 10:15:48</sys_updated_on>
+        <type>auto</type>
+        <value_only>false</value_only>
+    </sys_sg_screen_field>
+</record_update>
