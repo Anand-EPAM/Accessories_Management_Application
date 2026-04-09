@@ -1,0 +1,6 @@
+{
+  "scope": "x_epams_accessorie",
+  "scopeId": "4983797287844b5456cfea8e8bbb3586",
+  "name": "Accessories",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
