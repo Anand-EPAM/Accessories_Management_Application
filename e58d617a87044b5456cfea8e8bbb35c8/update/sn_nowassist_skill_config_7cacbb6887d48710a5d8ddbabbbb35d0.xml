@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_skill_config">
+    <sn_nowassist_skill_config action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <description><![CDATA[Suggest a category using incident fields such as cmdb assets and description. ]]></description>
+        <edited_in_nask>false</edited_in_nask>
+        <in_product_active>false</in_product_active>
+        <in_product_roles/>
+        <internal_name>incident_category.7cacbb6887d48710a5d8ddbabbbb35d0</internal_name>
+        <is_template>false</is_template>
+        <name>Incident Category</name>
+        <nap_skill_applicability display_value="Incident Category">961f4eb73b204f14cba3ced643e45a13</nap_skill_applicability>
+        <order>100</order>
+        <parent/>
+        <skill_family display_value="Other">a5efaf1c93764210aa5730f16489186d</skill_family>
+        <skill_id>e8acb76887d48710a5d8ddbabbbb35ec</skill_id>
+        <skill_table>sys_one_extend_capability</skill_table>
+        <state>0</state>
+        <success_message/>
+        <sys_class_name>sn_nowassist_skill_config</sys_class_name>
+        <sys_created_by>anand_yadav@epam.com</sys_created_by>
+        <sys_created_on>2026-04-14 07:08:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>7cacbb6887d48710a5d8ddbabbbb35d0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Incident Category</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AccessoriesManagementApplication" source="x_epams_acsmngapp">e58d617a87044b5456cfea8e8bbb35c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AccessoriesManagementApplication">e58d617a87044b5456cfea8e8bbb35c8</sys_scope>
+        <sys_update_name>sn_nowassist_skill_config_7cacbb6887d48710a5d8ddbabbbb35d0</sys_update_name>
+        <sys_updated_by>anand_yadav@epam.com</sys_updated_by>
+        <sys_updated_on>2026-05-06 11:46:08</sys_updated_on>
+    </sn_nowassist_skill_config>
+    <sys_translated_text action="delete_multiple" query="documentkey=7cacbb6887d48710a5d8ddbabbbb35d0"/>
+</record_update>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="one_api_service_plan">
+    <one_api_service_plan action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_processor/>
+        <name>___$y$t3m_bu1163r___-60acbb6887d48710a5d8ddbabbbb3574, a5d3dae1a3d20210883c25d1d71e6108, cbf929b27fe242100a03b6257d866548-default</name>
+        <output_processor display_value="OneExtendOutputProcessor">250bd34353111110c271ddeeff7b12da</output_processor>
+        <sys_class_name>one_api_service_plan</sys_class_name>
+        <sys_created_by>anand_yadav@epam.com</sys_created_by>
+        <sys_created_on>2026-05-06 11:44:16</sys_created_on>
+        <sys_id>ebae02773b204f14cba3ced643e45a3a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>___$y$t3m_bu1163r___-60acbb6887d48710a5d8ddbabbbb3574, a5d3dae1a3d20210883c25d1d71e6108, cbf929b27fe242100a03b6257d866548-default</sys_name>
+        <sys_package display_value="AccessoriesManagementApplication" source="x_epams_acsmngapp">e58d617a87044b5456cfea8e8bbb35c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AccessoriesManagementApplication">e58d617a87044b5456cfea8e8bbb35c8</sys_scope>
+        <sys_update_name>one_api_service_plan_ebae02773b204f14cba3ced643e45a3a</sys_update_name>
+        <sys_updated_by>anand_yadav@epam.com</sys_updated_by>
+        <sys_updated_on>2026-05-06 11:44:16</sys_updated_on>
+        <timeout_ms>60000</timeout_ms>
+    </one_api_service_plan>
+</record_update>

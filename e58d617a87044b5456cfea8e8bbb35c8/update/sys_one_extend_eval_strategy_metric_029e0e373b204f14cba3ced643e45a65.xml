@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_one_extend_eval_strategy_metric">
+    <sys_one_extend_eval_strategy_metric action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <definition display_value="Faithfulness Metric (Now LLM)">a5d3dae1a3d20210883c25d1d71e6108</definition>
+        <eval_strategy display_value="1st_evaluation">4a9e0e373b204f14cba3ced643e45a58</eval_strategy>
+        <gen_ai_config display_value="OneExtend Capability Definition: Faithfulness Metric (Now LLM)">aa55d2e5a3d20210883c25d1d71e6102</gen_ai_config>
+        <metric_name>Faithfulness Metric</metric_name>
+        <sys_class_name>sys_one_extend_eval_strategy_metric</sys_class_name>
+        <sys_created_by>anand_yadav@epam.com</sys_created_by>
+        <sys_created_on>2026-05-06 11:43:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>029e0e373b204f14cba3ced643e45a65</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Faithfulness Metric</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AccessoriesManagementApplication" source="x_epams_acsmngapp">e58d617a87044b5456cfea8e8bbb35c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AccessoriesManagementApplication">e58d617a87044b5456cfea8e8bbb35c8</sys_scope>
+        <sys_update_name>sys_one_extend_eval_strategy_metric_029e0e373b204f14cba3ced643e45a65</sys_update_name>
+        <sys_updated_by>anand_yadav@epam.com</sys_updated_by>
+        <sys_updated_on>2026-05-06 11:43:55</sys_updated_on>
+    </sys_one_extend_eval_strategy_metric>
+</record_update>

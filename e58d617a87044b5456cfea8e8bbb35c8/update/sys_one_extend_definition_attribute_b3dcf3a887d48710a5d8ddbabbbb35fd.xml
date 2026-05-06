@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_one_extend_definition_attribute">
+    <sys_one_extend_definition_attribute action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <apply_filter>false</apply_filter>
+        <attribute_label/>
+        <capability display_value="Incident Category">e8acb76887d48710a5d8ddbabbbb35ec</capability>
+        <choice_list/>
+        <contains_large_input>false</contains_large_input>
+        <data_type>glide_record</data_type>
+        <default_value>INC1147137</default_value>
+        <definition/>
+        <description>Incident to categorize</description>
+        <group/>
+        <hidden>false</hidden>
+        <info/>
+        <label>Incident</label>
+        <mandatory>false</mandatory>
+        <name>incident</name>
+        <order/>
+        <schema>{"tableName":"incident","sysId":"0023d51387666a1056cfea8e8bbb351b"}</schema>
+        <sys_class_name>sys_one_extend_definition_attribute</sys_class_name>
+        <sys_created_by>anand_yadav@epam.com</sys_created_by>
+        <sys_created_on>2026-04-14 07:09:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b3dcf3a887d48710a5d8ddbabbbb35fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>incident</sys_name>
+        <sys_package display_value="AccessoriesManagementApplication" source="x_epams_acsmngapp">e58d617a87044b5456cfea8e8bbb35c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AccessoriesManagementApplication">e58d617a87044b5456cfea8e8bbb35c8</sys_scope>
+        <sys_update_name>sys_one_extend_definition_attribute_b3dcf3a887d48710a5d8ddbabbbb35fd</sys_update_name>
+        <sys_updated_by>anand_yadav@epam.com</sys_updated_by>
+        <sys_updated_on>2026-04-14 07:09:46</sys_updated_on>
+        <translate>false</translate>
+        <truncate>false</truncate>
+        <type>input</type>
+        <user_query>false</user_query>
+    </sys_one_extend_definition_attribute>
+    <sys_translated_text action="delete_multiple" query="documentkey=b3dcf3a887d48710a5d8ddbabbbb35fd"/>
+</record_update>

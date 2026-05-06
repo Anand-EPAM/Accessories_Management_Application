@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="one_api_service_plan_feature">
+    <one_api_service_plan_feature action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability_condition/>
+        <applicability_condition_expression/>
+        <applicability_condition_table/>
+        <applicability_script><![CDATA[(function(currentInputs, context) {
+ /* customize condition logic here, return true or false */
+  var featureInput = currentInputs; 
+  if (typeof featureInput === "string") {
+ featureInput = JSON.parse(featureInput);
+    }
+
+    var metrics = featureInput && featureInput._meta && featureInput._meta.evaluationDetails && featureInput._meta.evaluationDetails.metrics;
+
+    return metrics && metrics.indexOf("63015aeda3920210883c25d1d71e6124") !== -1; //check for capability id of the metric
+})(currentInputs, context);]]></applicability_script>
+        <applicability_type>script</applicability_type>
+        <delay_output_processing>false</delay_output_processing>
+        <depends_on/>
+        <depends_on_list>efae02773b204f14cba3ced643e45a3b</depends_on_list>
+        <error_policy>continue_service_plan_execution</error_policy>
+        <feature display_value="a5d3dae1a3d20210883c25d1d71e6108">9fae02773b204f14cba3ced643e45a36</feature>
+        <return_request>true</return_request>
+        <service_plan display_value="___$y$t3m_bu1163r___-60acbb6887d48710a5d8ddbabbbb3574, a5d3dae1a3d20210883c25d1d71e6108, cbf929b27fe242100a03b6257d866548-default">ebae02773b204f14cba3ced643e45a3a</service_plan>
+        <sys_class_name>one_api_service_plan_feature</sys_class_name>
+        <sys_created_by>anand_yadav@epam.com</sys_created_by>
+        <sys_created_on>2026-05-06 11:44:16</sys_created_on>
+        <sys_id>2fae02773b204f14cba3ced643e45a3d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>___$y$t3m_bu1163r___-60acbb6887d48710a5d8ddbabbbb3574, a5d3dae1a3d20210883c25d1d71e6108, cbf929b27fe242100a03b6257d866548-default: a5d3dae1a3d20210883c25d1d71e6108</sys_name>
+        <sys_package display_value="AccessoriesManagementApplication" source="x_epams_acsmngapp">e58d617a87044b5456cfea8e8bbb35c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AccessoriesManagementApplication">e58d617a87044b5456cfea8e8bbb35c8</sys_scope>
+        <sys_update_name>one_api_service_plan_feature_2fae02773b204f14cba3ced643e45a3d</sys_update_name>
+        <sys_updated_by>anand_yadav@epam.com</sys_updated_by>
+        <sys_updated_on>2026-05-06 11:44:16</sys_updated_on>
+        <timeout_policy>continue_service_plan_execution</timeout_policy>
+        <timeout_sec>60</timeout_sec>
+    </one_api_service_plan_feature>
+</record_update>

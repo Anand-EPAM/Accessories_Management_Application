@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_generative_ai_config">
+    <sys_generative_ai_config action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <additional_configurations>{"skill_config_id":"7cacbb6887d48710a5d8ddbabbbb35d0"}</additional_configurations>
+        <ai_suggested>false</ai_suggested>
+        <definition>60acbb6887d48710a5d8ddbabbbb3574</definition>
+        <definition_table>sys_one_extend_capability_definition</definition_table>
+        <documentation/>
+        <max_tokens>500</max_tokens>
+        <min_word_count>-1</min_word_count>
+        <model>llm_generic_small</model>
+        <name>SuggestCategory</name>
+        <parent/>
+        <prompt>## Role  
+You are an incident categorization expert. Your task is to analyze incident fields (such as CMDB assets, descriptions, and short descriptions) to determine the most appropriate category for the incident.  
+
+## Context  
+The incident details to be analyzed include the following:
+- **CMDB assets involved**: {{incident.cmdb_ci}} 
+- **Incident description**:  {{incident.description}}
+- **Incident short description**:  {{incident.short_description}}
+## Instructions  
+1. Review the CMDB assets listed in the incident to identify relevant systems, hardware, or software components.  
+2. Analyze the incident description for keywords, errors, or context that indicate the nature of the issue (e.g., hardware failure, software bug, network issue).  
+3. Cross-reference the assets and description to determine the category that best aligns with the incident type (e.g., "Hardware Failure," "Software Issue," "Network Problem").  
+4. Ensure the category reflects the primary cause or scope of the incident based on the provided details.  
+
+## Output  
+The output should be the suggested category for the incident. For example:  
+"Category: Hardware Failure"  
+or  
+"Category: Network Problem"  
+
+---  
+**Note**: The output should avoid ambiguity and clearly reflect the most logical category based on the input assets and description.</prompt>
+        <prompt_template_role>user</prompt_template_role>
+        <provider_company/>
+        <request_tokens>32018</request_tokens>
+        <show_in_prompt_library>false</show_in_prompt_library>
+        <state>draft</state>
+        <sys_class_name>sys_generative_ai_config</sys_class_name>
+        <sys_created_by>anand_yadav@epam.com</sys_created_by>
+        <sys_created_on>2026-04-14 07:08:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>38acbb6887d48710a5d8ddbabbbb35a3</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>60acbb6887d48710a5d8ddbabbbb3574</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AccessoriesManagementApplication" source="x_epams_acsmngapp">e58d617a87044b5456cfea8e8bbb35c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AccessoriesManagementApplication">e58d617a87044b5456cfea8e8bbb35c8</sys_scope>
+        <sys_update_name>sys_generative_ai_config_38acbb6887d48710a5d8ddbabbbb35a3</sys_update_name>
+        <sys_updated_by>anand_yadav@epam.com</sys_updated_by>
+        <sys_updated_on>2026-05-06 11:52:34</sys_updated_on>
+        <temperature>0.2</temperature>
+        <thinking_tokens>0</thinking_tokens>
+        <version>1</version>
+    </sys_generative_ai_config>
+</record_update>

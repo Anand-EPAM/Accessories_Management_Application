@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_one_extend_eval_strategy">
+    <sys_one_extend_eval_strategy action="INSERT_OR_UPDATE">
+        <capability/>
+        <default>false</default>
+        <name>1st_evaluation</name>
+        <skill_config_id>7cacbb6887d48710a5d8ddbabbbb35d0</skill_config_id>
+        <sys_class_name>sys_one_extend_eval_strategy</sys_class_name>
+        <sys_created_by>anand_yadav@epam.com</sys_created_by>
+        <sys_created_on>2026-05-06 11:43:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>4a9e0e373b204f14cba3ced643e45a58</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1st_evaluation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AccessoriesManagementApplication" source="x_epams_acsmngapp">e58d617a87044b5456cfea8e8bbb35c8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AccessoriesManagementApplication">e58d617a87044b5456cfea8e8bbb35c8</sys_scope>
+        <sys_update_name>sys_one_extend_eval_strategy_4a9e0e373b204f14cba3ced643e45a58</sys_update_name>
+        <sys_updated_by>anand_yadav@epam.com</sys_updated_by>
+        <sys_updated_on>2026-05-06 11:43:55</sys_updated_on>
+    </sys_one_extend_eval_strategy>
+</record_update>
